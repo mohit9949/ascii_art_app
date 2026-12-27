@@ -1,7 +1,7 @@
 /* Keeps a copy of the app on the device so it opens without internet.
    Each open shows the saved copy at once and fetches any newer one for next time. */
-const CACHE = 'ascii-scenes-3';
-const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'thumb-fireworks.jpg', 'thumb-pond.jpg', 'thumb-summer.jpg', 'thumb-autumn.jpg', 'thumb-winter.jpg', 'private-eyes.mp4', 'private-eyes-thumb.jpg', 'private-snow.jpg', 'private-snow.mp3', 'private-snow-thumb.jpg'];
+const CACHE = 'ascii-scenes-4';
+const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'thumb-fireworks.jpg', 'thumb-pond.jpg', 'thumb-record.jpg', 'thumb-summer.jpg', 'thumb-autumn.jpg', 'thumb-winter.jpg', 'private-eyes.mp4', 'private-eyes-thumb.jpg', 'private-snow.jpg', 'private-snow.mp3', 'private-snow-thumb.jpg'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
