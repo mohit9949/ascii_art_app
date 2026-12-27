@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "ASCII Scenes",
+  "short_name": "ASCII Scenes",
+  "description": "Living ASCII art scenes, and a tool that turns your photos into ASCII art.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0a10",
+  "theme_color": "#0b0a10",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": { "action": "./share", "method": "POST", "enctype": "multipart/form-data", "params": { "files": [{ "name": "photo", "accept": ["image/*"] }] } },
+  "shortcuts": [
+    { "name": "Turn a photo into ASCII", "url": "./#create", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
